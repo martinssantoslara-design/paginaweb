@@ -1,12 +1,79 @@
 .cabecalho {
-padding: 15px 25px;
+
+ background-color: #7e3e1c; /*muda a cor do fundo*/
+
+ .cabecalho-link {
+
+ color: #fff;
+
+ text-decoration: none;
+
 }
+
+h1 {
+
+ color: #fff;
+
+ font-size: 24px;
+
+}
+
+padding: 15px 25px;
+
+ display: flex; /*transformaremos o cabeçalho em um contêiner flexível.*/
+
+ justify-content: space-between; /*posicionará os elementos nas extremidades, um à esquerda e outro à direita.*/
+
+ align-items: center; /*alinhará verticalmente todos os itens no centro do contêiner*/
+
+}
+
+
 
 .cartao {
+
 width: 260px;
+
 height: 200px;
+
 }
 
+
+
 .cartao-imagem {
+
 width: 100%;
+
 }
+
+body {
+
+  display: flex;
+
+ flex-direction: column; /*indicará que os elementos filhos (header, main e footer) devem ser organizados de cima para baixo.*/
+
+ min-height: 100vh; /*garante que o corpo ocupe 100% da altura da tela, mesmo com pouco conteúdo.*/
+
+ background-color: #f5f2f2;
+
+}
+
+main { /*expandirá até preencher todo o espaço disponível entre o cabeçalho e o rodapé, permitindo que o rodapé fique fixo no fim da tela, sem sobrepor o conteúdo.
+
+*/
+
+ flex: 1;
+
+}
+
+footer {
+
+ background-color: #7e3e1c;
+
+ padding: 15px 25px;
+
+ color: #fff;
+
+}
+
+
